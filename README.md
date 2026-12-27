@@ -34,10 +34,12 @@ I enjoy turning ideas into web experiences, experimenting with layouts, and lear
 
 | Project | Description | Tech |
 |---|---|---|
+| 🧮 Calculator | A simple calculator that performs basic mathematical operations. | HTML, CSS, JavaScript |
+| 🎵 Music Task | A music-themed web task focused on creative layout and styling. | HTML, CSS, JavaScript|
+| 🌐 Service Spot – Hackathon | A hackathon project designed to help users discover services and connect with service providers. | HTML, CSS, JavaScript |
 | 🌐 My Web Projects | A collection of my HTML and CSS practice projects. | HTML, CSS |
 | 🎨 Flexbox Practice | Website layouts created while learning CSS Flexbox. | HTML, CSS |
 | 💻 JavaScript Projects | Small projects and exercises to practice JavaScript. | JavaScript |
-
 ---
 
 ### 📚 Currently Working On
@@ -53,9 +55,9 @@ I enjoy turning ideas into web experiences, experimenting with layouts, and lear
 
 I'm always interested in learning, sharing ideas, and collaborating on creative projects.
 
-- 💼 LinkedIn: [Add your LinkedIn link](https://www.linkedin.com/)
-- 🌐 Portfolio: [Add your portfolio link](https://github.com/)
-- 📸 Instagram: [Add your Instagram link](https://www.instagram.com/)
+- 💼 LinkedIn: www.linkedin.com/in/rida-fatima-9a5b8b362
+- 🌐 Portfolio: https://ridafatima1234-bit.github.io/portfolio/
+
 
 ---
 
